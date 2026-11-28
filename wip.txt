@@ -1,2 +1,2 @@
 var ip = '27.17.185.71';
-var ip_update_date = '2026年 11月 28日 星期六 00:41:11 CST';
+var ip_update_date = '2026年 11月 29日 星期日 03:22:12 CST';
